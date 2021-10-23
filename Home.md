@@ -46,6 +46,6 @@ $ python app.py
 
 ローカル環境で作業が終わったらCommitしてPushする。
 
-!(Pull Request)[https://github.com/jphacks/C_2118/pulls]を出してmasterへのMergeを依頼する。
+[Pull Request](https://github.com/jphacks/C_2118/pulls)を出してmasterへのMergeを依頼する。
 
 プルリクを出した人とは別の人が確認をして問題がなければmasterに取り込まれる。不要なブランチは各自で消す。
