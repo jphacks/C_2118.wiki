@@ -38,3 +38,14 @@ $ pip install -r requirements.txt
 ```
 $ python app.py
 ```
+
+# 開発
+**masterに直接Pushは厳禁！**
+
+ローカル環境でブランチを切る。ブランチ名は被らないかつ具体的な名前を適当につける。(developなどはNG)
+
+ローカル環境で作業が終わったらCommitしてPushする。
+
+!(Pull Request)[https://github.com/jphacks/C_2118/pulls]を出してmasterへのMergeを依頼する。
+
+プルリクを出した人とは別の人が確認をして問題がなければmasterに取り込まれる。不要なブランチは各自で消す。
