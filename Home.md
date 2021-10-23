@@ -12,7 +12,7 @@ $ git clone git@github.com:jphacks/C_2118.git
 $ cd C_2118
 ```
 
-venvで仮想環境を作成する。
+venv(標準ライブラリ)で仮想環境を作成する。
 ```
 $ python -m venv myenv
 ```
