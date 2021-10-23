@@ -34,6 +34,11 @@ $ source myenv/bin/activate
 $ pip install -r requirements.txt
 ```
 
+(`data.sqlite`が無い場合)データベースを初期化
+```
+$ flask init-db
+```
+
 # 実行
 以下のコマンドを実行し`http://127.0.0.1:5000/`を開く。
 ```
