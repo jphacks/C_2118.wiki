@@ -39,8 +39,9 @@ $ pip install -r requirements.txt
 $ flask init-db
 ```
 
-`.env`ファイルを作成しAPIのキーなどを記述する。
+`.env`ファイルを作成し以下をコピペしてAPIのキーなどを記述する。
 ```
+# gooラボAPIのアプリケーションID 
 GOO_LAB_APP_ID=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
