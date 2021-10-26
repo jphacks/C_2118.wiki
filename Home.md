@@ -34,9 +34,14 @@ $ source myenv/bin/activate
 $ pip install -r requirements.txt
 ```
 
-(`data.sqlite`が無い場合)データベースを初期化
+(`data.sqlite`が無い場合)データベースを初期化する。
 ```
 $ flask init-db
+```
+
+`.env`ファイルを作成しAPIのキーなどを記述する。
+```
+GOO_LAB_APP_ID=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
 # 実行
