@@ -8,4 +8,5 @@
 | GET      | `/`                     | トップページ             |                                               | **HTML** トップページ            |
 | POST     | `/comment`              | 新規のコメントを作成する | **JSON** 親コメントのID・タイトル・本文・賛否 | 作成されたコメントのID           |
 | GET      | `/comment/{comment ID}` | 既存のコメントのページ   |                                               | **HTML** 個々のコメントページ    |
+| GET     | `/comment/{comment ID}/parents`              | 親コメント一覧を取得 |                                               | **JSON** 親コメント一覧 |
 | GET      | `/comments` | 既存のコメントの一覧ページ   |                                               | **HTML** コメントの一覧ページ    |
