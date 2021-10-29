@@ -45,6 +45,24 @@ $ flask init-db
 GOO_LAB_APP_ID=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
+## 感情分析APIサーバー
+
+以下の操作はすべて、 `/api/sentiment/` 内で行ってください。
+
+venv作るところまでは一緒。
+
+[https://github.com/BandaiNamcoResearchInc/sentiment-analysis-adapter/releases](https://github.com/BandaiNamcoResearchInc/sentiment-analysis-adapter/releases) にあるadapterを展開して、`./adapter/sst-2/` となるようにする。
+
+transformersとやらをcloneする。
+```
+$ git clone https://github.com/huggingface/transformers
+```
+
+必要なライブラリをインストールする。
+```
+$ pip install -r requirements.txt
+```
+
 # 実行
 以下のコマンドを実行し`http://127.0.0.1:5000/`を開く。
 ```
