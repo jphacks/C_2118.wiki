@@ -7,10 +7,15 @@ Python 3.10をインストールする。
 - https://www.python.org/downloads/
 
 
-このリポジトリをCloneしてディレクトリに移動する。
+このリポジトリをCloneする。
 ```
 $ git clone git@github.com:jphacks/C_2118.git
-$ cd C_2118
+```
+
+## 掲示板本体
+ディレクトリに移動する。
+```
+$ cd C_2118/web
 ```
 
 venv(標準ライブラリ)で仮想環境を作成する。
